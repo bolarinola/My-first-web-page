@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Pre Project Document</title>
+    <style>
+        body{
+            background-color: rgb(226, 238, 238);
+            display: flex;
+            flex-direction: column;
+            min-height: 95vh;
+            margin: 50px 50px 0 50px;
+        }
+        .card{
+            width: 45%;
+        }
+        .project{
+          flex: 1;
+        }
+        p{
+            font-size: 1.5em;
+        }
+        .logo{
+            height: 70px;
+            padding: 0 0rem;
+            margin-left: 20px;
+        }
+        h1{
+            font-size: 5rem;
+        }
+        .creative{
+            color: blue;
+        }
+        .image{
+            float: left;
+            height: 200px;
+            margin-right: 50px;
+        }
+        .left{
+            float: left;
+        }
+        .right{
+            float: right;
+        }
+        
+        .down{
+            text-align: right;
+            color: yellowgreen;
+        }
+        @media(max-width:680px){
+            h1{
+                text-align: center;
+                font-size: 3.5rem;
+            }
+            .card{
+                width: 100%;
+                display: block;
+                margin-bottom: 30px;
+                text-align: justify;
+            }
+            .card img{
+                margin-bottom: 10px;
+                width: 100%;
+                display: inline;
+                object-fit: cover;
+            }
+            .logo{
+                height: 50px;
+            }
+        }
+        a{
+            text-decoration: none;
+        }
+
+       
+    </style>
+</head>
+<body>
+    <div class="project">
+        <img src="dev-removebg-preview.png" class="logo" alt="">
+        <h1 class="bold-heading">We are a <span class="creative">Creative</span>  <br>Design Agency</h1>
+
+        <div class="left card">
+            <img src="Adventure.jpg" class="first image" alt="">
+            <h2 class="box-title">Nature</h2>
+            <p class="main-body">Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus suscipit asperiores harum minus aperiam delectus natus laborum in aspernatur deserunt neque saepe dolor possimus ab, perspiciatis iste dicta non! <a href="https://www.google.com/">Click here.</a> </p>
+        </div>
+
+        <div class="right card">
+            <img src="choice.jpg" class="second image" alt="">
+            <h2 class="box-heading">Construction</h2>
+            <p class="text-body">Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit illum voluptas quam nulla totam necessitatibus odio eos, nesciunt sapiente magnam error quo neque pariatur? Aperiam exercitationem quod veritatis beatae cumque!</p>
+        </div>
+    </div>
+    <footer class="down">Create. Develop. Design</footer>
+</body>
+</html>
